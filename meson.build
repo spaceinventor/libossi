@@ -30,3 +30,4 @@ pkg.generate(
 )
 
 ossi_dep = declare_dependency(dependencies: dependencies, include_directories: includes, link_with : ossi_lib)
+meson.override_dependency('ossi', ossi_dep)
