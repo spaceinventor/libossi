@@ -27,6 +27,7 @@ vmem_compress_fnc_t vmem_server_get_compress_fnc(void) {
 }
 
 static int vmem_codec_request_handler(csp_conn_t *conn, csp_packet_t *packet, void *context) {
+	(void)context;
 
 	vmem_request_t * request = (void *) packet->data;
 
